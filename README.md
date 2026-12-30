@@ -2,6 +2,8 @@
 
 An automated, simulated IoT aquaponic ecosystem that links aquatic life, plant cultivation, and climate control across a multi-microcontroller network. Built and tested using **SimulIDE**, **Arduino firmwares**, and a **Python web-based supervision dashboard**.
 
+\--- ## 🖼️ Screenshots &amp; Interfaces ### Real-Time Web Supervision Dashboard ![Web Dashboard](screenshots/Screenshot%202026-12-28%20164400.png) \*Monitors real-time telemetry across aquatic, botanical, and atmospheric zones with automatic sensor tracking.\* ### Control Panel &amp; Scenario Simulator ![Control Panel](screenshots/Screenshot%202026-12-28%20164427.png) \*Manual control panel with 10 pre-configured failure and stress-testing scenarios.\* ---
+
 ---
 
 ## 📌 System Architecture
