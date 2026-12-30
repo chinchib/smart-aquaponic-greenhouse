@@ -1,0 +1,465 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Subcircuit" CircId="Mega-30" mainComp="false" Show_id="true" Show_Val="false" Pos="-240,-472" rotation="0" hflip="1" vflip="1" label="HUB" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Logic_Symbol="false">
+<mainCompProps MainCompId="mega2560-63" Frequency="16 MHz" Program="../../../HUB_mega/build/arduino.avr.mega/HUB_mega.ino.hex" Auto_Load="false" saveEepr="true" MainMcu="false" SerialMon="-1" />
+</item>
+
+<item itemtype="SerialPort" CircId="SerialPort-41" mainComp="false" Show_id="false" Show_Val="false" Pos="-148,-340" rotation="0" hflip="1" vflip="1" label="SerialPort-41" idLabPos="-20,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Auto="false" Port="COM10" Baudrate="9600 _Bd" DataBits="8 _bits" StopBits="1 _bits" SerialMon="false" />
+
+<item itemtype="DcMotor" CircId="DcMotor-42" mainComp="false" Show_id="true" Show_Val="false" Pos="516,24" rotation="-270" hflip="1" vflip="1" label="DcMotor-42" idLabPos="-22,-48" labelrot="0" valLabPos="-14,36" valLabRot="0" RPM_Nominal="60 _RPM" Volt_Nominal="5 V" Resistance="100 Ω" />
+
+<item itemtype="Subcircuit" CircId="Uno-43" mainComp="false" Show_id="true" Show_Val="false" Pos="116,-56" rotation="0" hflip="1" vflip="1" label="Uno-43" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Logic_Symbol="false">
+<mainCompProps MainCompId="mega328-109" Frequency="16 MHz" Program="../../../../Pictures/whatsapp/yooT/climat-V1/build/arduino.avr.uno/climat-V1.ino.hex" Auto_Load="false" saveEepr="true" MainMcu="false" SerialMon="-1" />
+</item>
+
+<item itemtype="Resistor" CircId="Resistor-45" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="304,100" rotation="0" hflip="1" vflip="1" label="Resistor-45" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="1 kΩ" />
+
+<item itemtype="Servo" CircId="Servo-46" mainComp="false" Show_id="true" Show_Val="false" Pos="596,188" rotation="0" hflip="1" vflip="1" label="Servo-46" idLabPos="-9.15879,-58.2432" labelrot="0" valLabPos="-16,20" valLabRot="0" Speed="0.2 _s/60º" MinPulse="1000 _µs" MaxPulse="2000 _µs" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" />
+
+<item itemtype="Rail" CircId="Rail-47" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="456,148" rotation="-270" hflip="1" vflip="1" label="Rail-47" idLabPos="-5,-10" labelrot="-90" valLabPos="-12,6" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Led" CircId="Led-48" mainComp="false" Show_id="false" Show_Val="false" Pos="396,272" rotation="90" hflip="1" vflip="1" label="Led-48" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Green" Grounded="false" Threshold="3.5 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Rail" CircId="Rail-50" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="516,-100" rotation="90" hflip="1" vflip="1" label="Rail-50" idLabPos="-5,-10" labelrot="-90" valLabPos="-12,6" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Ground" CircId="Ground-51" mainComp="false" Show_id="false" Show_Val="false" Pos="396,172" rotation="0" hflip="1" vflip="1" label="Ground-51" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="BJT" CircId="BJT-52" mainComp="false" Show_id="false" Show_Val="false" Pos="388,100" rotation="0" hflip="1" vflip="1" label="BJT-52" idLabPos="18,0" labelrot="0" valLabPos="-16,20" valLabRot="0" PNP="false" Gain="100" Vcrit="0.670736 V" />
+
+<item itemtype="Resistor" CircId="Resistor-53" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="244,280" rotation="0" hflip="1" vflip="1" label="Resistor-53" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Ground" CircId="Ground-54" mainComp="false" Show_id="false" Show_Val="false" Pos="396,348" rotation="0" hflip="1" vflip="1" label="Ground-54" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Led" CircId="Led-55" mainComp="false" Show_id="false" Show_Val="false" Pos="328,280" rotation="0" hflip="1" vflip="1" label="Led-55" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-56" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="308,216" rotation="0" hflip="1" vflip="1" label="Resistor-56" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Dht22" CircId="Dht22-57" mainComp="false" Show_id="false" Show_Val="false" Pos="208,-76" rotation="0" hflip="1" vflip="1" label="Dht22-57" idLabPos="-28,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" DHT22="DHT22" TempInc="0.5 °C" HumiInc="5 _%" />
+
+<item itemtype="Led" CircId="Led-58" mainComp="false" Show_id="false" Show_Val="false" Pos="272,340" rotation="0" hflip="1" vflip="1" label="Led-58" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Red" Grounded="false" Threshold="1.8 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Ground" CircId="Ground-59" mainComp="false" Show_id="false" Show_Val="false" Pos="340,332" rotation="0" hflip="1" vflip="1" label="Ground-59" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-60" mainComp="false" Show_id="false" Show_Val="false" Pos="300,400" rotation="0" hflip="1" vflip="1" label="Ground-60" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Diode" CircId="Diode-61" mainComp="false" Show_id="false" Show_Val="false" Pos="396,24" rotation="-270" hflip="1" vflip="1" label="Diode-61" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Model="Diode Default" Threshold="0.634767 V" MaxCurrent="1 A" Resistance="0.05 Ω" BrkDownV="0 V" SatCurrent="171.435 nA" EmCoef="2" />
+
+<item itemtype="Ground" CircId="Ground-62" mainComp="false" Show_id="false" Show_Val="false" Pos="504,248" rotation="0" hflip="1" vflip="1" label="Ground-62" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Resistor" CircId="Resistor-63" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="212,340" rotation="0" hflip="1" vflip="1" label="Resistor-63" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Diode" CircId="Diode-65" mainComp="false" Show_id="false" Show_Val="false" Pos="-752,-148" rotation="90" hflip="1" vflip="1" label="Diode-65" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Model="Diode Default" Threshold="0.634767 V" MaxCurrent="1 A" Resistance="0.05 Ω" BrkDownV="0 V" SatCurrent="171.435 nA" EmCoef="2" />
+
+<item itemtype="Ground" CircId="Ground-66" mainComp="false" Show_id="false" Show_Val="false" Pos="-748,-216" rotation="0" hflip="1" vflip="1" label="Ground-66" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-67" mainComp="false" Show_id="false" Show_Val="false" Pos="-744,-388" rotation="0" hflip="1" vflip="1" label="Ground-67" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-68" mainComp="false" Show_id="false" Show_Val="false" Pos="-500,-196" rotation="90" hflip="1" vflip="1" label="Ground-68" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-69" mainComp="false" Show_id="false" Show_Val="false" Pos="-688,-360" rotation="0" hflip="1" vflip="1" label="Ground-69" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Switch" CircId="Switch-72" mainComp="false" Show_id="false" Show_Val="false" Pos="-508,-236" rotation="0" hflip="1" vflip="1" label="Switch-72" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" DT="false" Poles="1" />
+
+<item itemtype="Led" CircId="Led-74" mainComp="false" Show_id="false" Show_Val="false" Pos="-728,-372" rotation="0" hflip="1" vflip="1" label="Led-74" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Green" Grounded="false" Threshold="3.5 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-76" mainComp="false" ShowProp="Resistance" Show_id="true" Show_Val="true" Pos="-320,-324" rotation="0" hflip="1" vflip="1" label="WATA" idLabPos="-16,-40" labelrot="0" valLabPos="9.46245,-12.6166" valLabRot="0" Resistance="1 kΩ" Value_Ohm="697 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Ground" CircId="Ground-78" mainComp="false" Show_id="false" Show_Val="false" Pos="-520,-428" rotation="0" hflip="1" vflip="1" label="Ground-78" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-81" mainComp="false" Show_id="false" Show_Val="false" Pos="-480,-424" rotation="-90" hflip="1" vflip="1" label="Ground-81" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-83" mainComp="false" Show_id="false" Show_Val="false" Pos="-804,-364" rotation="0" hflip="1" vflip="1" label="Ground-83" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Resistor" CircId="Resistor-84" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-724,-244" rotation="0" hflip="1" vflip="1" label="Resistor-84" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="10 kΩ" />
+
+<item itemtype="Resistor" CircId="Resistor-85" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-708,-324" rotation="0" hflip="1" vflip="1" label="Resistor-85" idLabPos="-16,-24" labelrot="0" valLabPos="-8.29847,3.89958" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-86" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-736,-308" rotation="0" hflip="1" vflip="1" label="Resistor-86" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-87" mainComp="false" ShowProp="Resistance" Show_id="true" Show_Val="true" Pos="-516,-376" rotation="0" hflip="1" vflip="1" label="PH" idLabPos="-16,-40" labelrot="0" valLabPos="15,-20" valLabRot="0" Resistance="1 kΩ" Value_Ohm="500 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-88" mainComp="false" ShowProp="Resistance" Show_id="true" Show_Val="true" Pos="-400,-364" rotation="0" hflip="1" vflip="1" label="TURBIDITY" idLabPos="-16,-40" labelrot="0" valLabPos="15.881,-18.2381" valLabRot="0" Resistance="1 kΩ" Value_Ohm="388 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Ground" CircId="Ground-89" mainComp="false" Show_id="false" Show_Val="false" Pos="-816,-272" rotation="180" hflip="1" vflip="1" label="Ground-89" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="AudioOut" CircId="AudioOut-90" mainComp="false" Show_id="false" Show_Val="false" Pos="-572,-444" rotation="-90" hflip="1" vflip="1" label="AudioOut-90" idLabPos="-20,-36" labelrot="0" valLabPos="-16,20" valLabRot="0" Buzzer="false" Impedance="8 Ω" Frequency="1 kHz" />
+
+<item itemtype="BJT" CircId="BJT-91" mainComp="false" Show_id="false" Show_Val="false" Pos="-796,-224" rotation="180" hflip="1" vflip="1" label="BJT-91" idLabPos="18,0" labelrot="0" valLabPos="-16,20" valLabRot="0" PNP="false" Gain="100" Vcrit="0.670736 V" />
+
+<item itemtype="Ground" CircId="Ground-92" mainComp="false" Show_id="false" Show_Val="false" Pos="-692,-392" rotation="0" hflip="1" vflip="1" label="Ground-92" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Resistor" CircId="Resistor-93" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-820,-300" rotation="0" hflip="1" vflip="1" label="Resistor-93" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-94" mainComp="false" ShowProp="Resistance" Show_id="true" Show_Val="true" Pos="-348,-264" rotation="0" hflip="1" vflip="1" label="WATA temp" idLabPos="-16,-40" labelrot="0" valLabPos="15,-20" valLabRot="0" Resistance="1 kΩ" Value_Ohm="589 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Resistor" CircId="Resistor-95" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-764,-268" rotation="180" hflip="1" vflip="1" label="Resistor-95" idLabPos="-16,-24" labelrot="0" valLabPos="-16,4.38424" valLabRot="0" Resistance="1 kΩ" />
+
+<item itemtype="Subcircuit" CircId="Uno-96" mainComp="false" Show_id="true" Show_Val="false" Pos="-692,-360" rotation="0" hflip="1" vflip="1" label="Uno-96" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Logic_Symbol="false">
+<mainCompProps MainCompId="mega328-109" Frequency="16 MHz" Program="../../../../Pictures/whatsapp/yooT/fish_v6/build/arduino.avr.uno/fish_v6.ino.hex" Auto_Load="false" saveEepr="true" MainMcu="false" SerialMon="-1" />
+</item>
+
+<item itemtype="Ground" CircId="Ground-97" mainComp="false" Show_id="false" Show_Val="false" Pos="-432,-400" rotation="-90" hflip="1" vflip="1" label="Ground-97" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Resistor" CircId="Resistor-98" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-720,-292" rotation="0" hflip="1" vflip="1" label="Resistor-98" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Led" CircId="Led-99" mainComp="false" Show_id="false" Show_Val="false" Pos="-780,-320" rotation="0" hflip="1" vflip="1" label="Led-99" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Red" Grounded="false" Threshold="1.8 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Servo" CircId="Servo-101" mainComp="false" Show_id="true" Show_Val="false" Pos="-352,-196" rotation="0" hflip="1" vflip="1" label="Servo-101" idLabPos="-16,-40" labelrot="0" valLabPos="-16,20" valLabRot="0" Speed="0.2 _s/60º" MinPulse="1000 _µs" MaxPulse="2000 _µs" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" />
+
+<item itemtype="Led" CircId="Led-103" mainComp="false" Show_id="false" Show_Val="false" Pos="-720,-352" rotation="0" hflip="1" vflip="1" label="Led-103" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Orange" Grounded="false" Threshold="2 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Led" CircId="Led-104" mainComp="false" Show_id="false" Show_Val="false" Pos="-844,-340" rotation="0" hflip="1" vflip="1" label="Led-104" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Ground" CircId="Ground-106" mainComp="false" Show_id="false" Show_Val="false" Pos="-416,-380" rotation="-90" hflip="1" vflip="1" label="Ground-106" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="DcMotor" CircId="DcMotor-108" mainComp="false" Show_id="true" Show_Val="false" Pos="-816,-132" rotation="-90" hflip="1" vflip="1" label="DcMotor-108" idLabPos="-22,-48" labelrot="0" valLabPos="-14,36" valLabRot="0" RPM_Nominal="60 _RPM" Volt_Nominal="5 V" Resistance="100 Ω" />
+
+<item itemtype="Ground" CircId="Ground-109" mainComp="false" Show_id="false" Show_Val="false" Pos="-452,-416" rotation="-90" hflip="1" vflip="1" label="Ground-109" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Led" CircId="Led-147" mainComp="false" ShowProp="Color" Show_id="false" Show_Val="true" Pos="824,-328" rotation="0" hflip="1" vflip="1" label="Led-147" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="DcMotor" CircId="DcMotor-149" mainComp="false" Show_id="true" Show_Val="false" Pos="204,-476" rotation="0" hflip="1" vflip="1" label="DcMotor-149" idLabPos="-22,-48" labelrot="0" valLabPos="-14,36" valLabRot="0" RPM_Nominal="60 _RPM" Volt_Nominal="5 V" Resistance="100 Ω" />
+
+<item itemtype="Led" CircId="Led-153" mainComp="false" ShowProp="Color" Show_id="false" Show_Val="true" Pos="856,-476" rotation="0" hflip="1" vflip="1" label="Led-153" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Red" Grounded="false" Threshold="1.8 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-154" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="132,-572" rotation="0" hflip="1" vflip="1" label="Resistor-154" idLabPos="-16,-24" labelrot="0" valLabPos="-13.5322,10.113" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Led" CircId="Led-155" mainComp="false" ShowProp="Color" Show_id="false" Show_Val="true" Pos="732,-484" rotation="0" hflip="1" vflip="1" label="Led-155" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Green" Grounded="false" Threshold="3.5 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Led" CircId="Led-159" mainComp="false" ShowProp="Color" Show_id="true" Show_Val="true" Pos="664,-532" rotation="0" hflip="1" vflip="1" label="Led-159" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="White" Grounded="false" Threshold="4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Diode" CircId="Diode-160" mainComp="false" Show_id="false" Show_Val="false" Pos="148,-192" rotation="0" hflip="1" vflip="1" label="Diode-160" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Model="Diode Default" Threshold="0.634767 V" MaxCurrent="1 A" Resistance="0.05 Ω" BrkDownV="0 V" SatCurrent="171.435 nA" EmCoef="2" />
+
+<item itemtype="Subcircuit" CircId="Uno-161" mainComp="false" Show_id="true" Show_Val="false" Pos="240,-380" rotation="0" hflip="1" vflip="1" label="Uno-161" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Logic_Symbol="false">
+<mainCompProps MainCompId="mega328-109" Frequency="16 MHz" Program="../../../../Pictures/whatsapp/yooT/Archive/plant_v3/build/arduino.avr.uno/plant_v3.ino.hex" Auto_Load="false" saveEepr="true" MainMcu="true" SerialMon="-1" />
+</item>
+
+<item itemtype="Potentiometer" CircId="Potentiometer-163" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="832,-392" rotation="0" hflip="1" vflip="1" label="Potentiometer-163" idLabPos="-16,-40" labelrot="0" valLabPos="15,-20" valLabRot="0" Resistance="1 kΩ" Value_Ohm="500 Ω" Slider="false" Scale="1" />
+
+<item itemtype="LDR" CircId="LDR-164" mainComp="false" Show_id="false" Show_Val="false" Pos="576,-456" rotation="0" hflip="1" vflip="1" label="LDR-164" idLabPos="-16,-24" labelrot="0" valLabPos="-16,30" valLabRot="0" Lux="488 Lux" Min_Lux="1e-12 Lux" Max_Lux="1000 Lux" Dial_Step="0 Lux" Gamma="0.8582" R1="127410 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Resistor" CircId="Resistor-165" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="764,-616" rotation="0" hflip="1" vflip="1" label="Resistor-165" idLabPos="-16,-24" labelrot="0" valLabPos="-16.3225,10.2092" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-166" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="312,-500" rotation="0" hflip="1" vflip="1" label="Potentiometer-166" idLabPos="-16,-40" labelrot="0" valLabPos="15,-20" valLabRot="0" Resistance="1 kΩ" Value_Ohm="898 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Resistor" CircId="Resistor-167" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="444,-600" rotation="0" hflip="1" vflip="1" label="Resistor-167" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-168" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="176,-336" rotation="0" hflip="1" vflip="1" label="Resistor-168" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="1 kΩ" />
+
+<item itemtype="Resistor" CircId="Resistor-169" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="508,-624" rotation="0" hflip="1" vflip="1" label="Resistor-169" idLabPos="-16,-24" labelrot="0" valLabPos="-2.58107,7.64519" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="BJT" CircId="BJT-172" mainComp="false" Show_id="true" Show_Val="false" Pos="56,-260" rotation="0" hflip="1" vflip="1" label="BJT-172" idLabPos="18,0" labelrot="0" valLabPos="-16,20" valLabRot="0" PNP="false" Gain="100" Vcrit="0.670736 V" />
+
+<item itemtype="Resistor" CircId="Resistor-175" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="372,-468" rotation="0" hflip="1" vflip="1" label="Resistor-175" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="10 kΩ" />
+
+<item itemtype="Node" CircId="Node-44" mainComp="false" Pos="516,-40" />
+
+<item itemtype="Node" CircId="Node-49" mainComp="false" Pos="396,64" />
+
+<item itemtype="Node" CircId="Node-64" mainComp="false" Pos="-536,-264" />
+
+<item itemtype="Node" CircId="Node-71" mainComp="false" Pos="-752,-104" />
+
+<item itemtype="Node" CircId="Node-73" mainComp="false" Pos="-540,-264" />
+
+<item itemtype="Node" CircId="Node-75" mainComp="false" Pos="-516,-264" />
+
+<item itemtype="Node" CircId="Node-77" mainComp="false" Pos="-804,-192" />
+
+<item itemtype="Node" CircId="Node-79" mainComp="false" Pos="-508,-264" />
+
+<item itemtype="Node" CircId="Node-80" mainComp="false" Pos="-684,-288" />
+
+<item itemtype="Node" CircId="Node-82" mainComp="false" Pos="-528,-264" />
+
+<item itemtype="Node" CircId="Node-105" mainComp="false" Pos="-520,-264" />
+
+<item itemtype="Node" CircId="Node-107" mainComp="false" Pos="-504,-264" />
+
+<item itemtype="Node" CircId="Node-110" mainComp="false" Pos="-676,-344" />
+
+<item itemtype="Node" CircId="Node-111" mainComp="false" Pos="-684,-344" />
+
+<item itemtype="Node" CircId="Node-146" mainComp="false" Pos="448,-244" />
+
+<item itemtype="Node" CircId="Node-148" mainComp="false" Pos="384,-280" />
+
+<item itemtype="Node" CircId="Node-150" mainComp="false" Pos="64,-276" />
+
+<item itemtype="Node" CircId="Node-151" mainComp="false" Pos="508,-244" />
+
+<item itemtype="Node" CircId="Node-152" mainComp="false" Pos="392,-280" />
+
+<item itemtype="Node" CircId="Node-156" mainComp="false" Pos="376,-288" />
+
+<item itemtype="Node" CircId="Node-157" mainComp="false" Pos="368,-288" />
+
+<item itemtype="Node" CircId="Node-158" mainComp="false" Pos="476,-244" />
+
+<item itemtype="Node" CircId="Node-162" mainComp="false" Pos="164,-416" />
+
+<item itemtype="Node" CircId="Node-170" mainComp="false" Pos="244,-244" />
+
+<item itemtype="Node" CircId="Node-173" mainComp="false" Pos="372,-336" />
+
+<item itemtype="Node" CircId="Node-174" mainComp="false" Pos="372,-280" />
+
+<item itemtype="Node" CircId="Node-176" mainComp="false" Pos="216,-280" />
+
+<item itemtype="Node" CircId="Node-177" mainComp="false" Pos="164,-408" />
+
+<item itemtype="Connector" uid="Connector-111" startpinid="Mega-30-1" endpinid="SerialPort-41-pin1" pointList="-232,-344,-200,-344,-200,-332,-188,-332" />
+
+<item itemtype="Connector" uid="Connector-112" startpinid="Mega-30-0" endpinid="SerialPort-41-pin0" pointList="-232,-352,-188,-352,-188,-348" />
+
+<item itemtype="Connector" uid="Connector-113" startpinid="Led-55-lPin" endpinid="Resistor-53-rPin" pointList="312,280,260,280" />
+
+<item itemtype="Connector" uid="Connector-114" startpinid="Resistor-45-lPin" endpinid="Uno-43-8" pointList="288,100,216,100,216,32,124,32" />
+
+<item itemtype="Connector" uid="Connector-115" startpinid="Led-58-rPin" endpinid="Ground-60-Gnd" pointList="288,340,288,384,300,384" />
+
+<item itemtype="Connector" uid="Connector-116" startpinid="Led-48-lPin" endpinid="Resistor-56-rPin" pointList="396,256,396,216,324,216" />
+
+<item itemtype="Connector" uid="Connector-117" startpinid="Led-48-rPin" endpinid="Ground-54-Gnd" pointList="396,288,396,332" />
+
+<item itemtype="Connector" uid="Connector-118" startpinid="Resistor-63-lPin" endpinid="Uno-43-12" pointList="196,340,124,340,124,64" />
+
+<item itemtype="Connector" uid="Connector-119" startpinid="BJT-52-emiter" endpinid="Ground-51-Gnd" pointList="396,116,396,156" />
+
+<item itemtype="Connector" uid="Connector-120" startpinid="Node-49-2" endpinid="BJT-52-collector" pointList="396,64,396,84" />
+
+<item itemtype="Connector" uid="Connector-121" startpinid="Node-44-2" endpinid="DcMotor-42-lPin" pointList="516,-40,516,-16" />
+
+<item itemtype="Connector" uid="Connector-122" startpinid="Diode-61-rPin" endpinid="Node-44-0" pointList="396,40,396,-40,516,-40" />
+
+<item itemtype="Connector" uid="Connector-123" startpinid="Led-58-lPin" endpinid="Resistor-63-rPin" pointList="256,340,228,340" />
+
+<item itemtype="Connector" uid="Connector-124" startpinid="Servo-46-in1" endpinid="Ground-62-Gnd" pointList="548,188,504,188,504,232" />
+
+<item itemtype="Connector" uid="Connector-125" startpinid="Resistor-53-lPin" endpinid="Uno-43-11" pointList="228,280,124,280,124,56" />
+
+<item itemtype="Connector" uid="Connector-126" startpinid="Diode-61-lPin" endpinid="Node-49-0" pointList="396,8,396,64" />
+
+<item itemtype="Connector" uid="Connector-127" startpinid="Servo-46-in2" endpinid="Uno-43-9" pointList="548,204,548,272,424,272,424,40,124,40" />
+
+<item itemtype="Connector" uid="Connector-128" startpinid="Led-55-rPin" endpinid="Ground-59-Gnd" pointList="344,280,344,316,340,316" />
+
+<item itemtype="Connector" uid="Connector-129" startpinid="DcMotor-42-rPin" endpinid="Node-49-1" pointList="516,64,396,64" />
+
+<item itemtype="Connector" uid="Connector-130" startpinid="Resistor-45-rPin" endpinid="BJT-52-base" pointList="320,100,372,100" />
+
+<item itemtype="Connector" uid="Connector-131" startpinid="Resistor-56-lPin" endpinid="Uno-43-10" pointList="292,216,124,216,124,48" />
+
+<item itemtype="Connector" uid="Connector-132" startpinid="Servo-46-in0" endpinid="Rail-47-outnod" pointList="548,172,456,172,456,164" />
+
+<item itemtype="Connector" uid="Connector-133" startpinid="Dht22-57-inPin" endpinid="Uno-43-2" pointList="172,-80,124,-80,124,-24" />
+
+<item itemtype="Connector" uid="Connector-134" startpinid="Node-44-1" endpinid="Rail-50-outnod" pointList="516,-40,516,-84" />
+
+<item itemtype="Connector" uid="Connector-138" startpinid="Mega-30-15" endpinid="Uno-43-1" pointList="-232,-376,-24,-376,-24,-32,124,-32" />
+
+<item itemtype="Connector" uid="Connector-139" startpinid="Mega-30-14" endpinid="Uno-43-0" pointList="-232,-368,-44,-368,-44,-40,124,-40" />
+
+<item itemtype="Connector" uid="Connector-150" startpinid="Servo-101-in1" endpinid="Ground-68-Gnd" pointList="-400,-196,-484,-196" />
+
+<item itemtype="Connector" uid="Connector-151" startpinid="Ground-92-Gnd" endpinid="Led-74-rPin" pointList="-692,-408,-712,-408,-712,-372" />
+
+<item itemtype="Connector" uid="Connector-152" startpinid="Node-107-1" endpinid="Switch-72-switch0pinN" pointList="-504,-264,-492,-264,-492,-236" />
+
+<item itemtype="Connector" uid="Connector-154" startpinid="DcMotor-108-lPin" endpinid="Node-71-0" pointList="-816,-92,-752,-92,-752,-104" />
+
+<item itemtype="Connector" uid="Connector-155" startpinid="Servo-101-in0" endpinid="Node-64-1" pointList="-400,-212,-536,-212,-536,-264" />
+
+<item itemtype="Connector" uid="Connector-156" startpinid="Resistor-86-rPin" endpinid="Uno-96-4" pointList="-720,-308,-684,-308,-684,-312" />
+
+<item itemtype="Connector" uid="Connector-157" startpinid="Node-77-2" endpinid="Diode-65-lPin" pointList="-804,-192,-752,-192,-752,-164" />
+
+<item itemtype="Connector" uid="Connector-158" startpinid="Potentiometer-76-PinB" endpinid="Node-105-1" pointList="-304,-324,-520,-324,-520,-264" />
+
+<item itemtype="Connector" uid="Connector-159" startpinid="Potentiometer-88-PinM" endpinid="Uno-96-A2" pointList="-400,-348,-540,-348,-540,-320" />
+
+<item itemtype="Connector" uid="Connector-160" startpinid="Node-80-2" endpinid="Switch-72-pinP0" pointList="-684,-288,-684,-236,-524,-236" />
+
+<item itemtype="Connector" uid="Connector-162" startpinid="Led-103-rPin" endpinid="Ground-69-Gnd" pointList="-704,-352,-704,-376,-688,-376" />
+
+<item itemtype="Connector" uid="Connector-163" startpinid="DcMotor-108-rPin" endpinid="Node-77-1" pointList="-816,-172,-816,-192,-804,-192" />
+
+<item itemtype="Connector" uid="Connector-165" startpinid="Resistor-84-lPin" endpinid="Ground-66-Gnd" pointList="-740,-244,-748,-244,-748,-232" />
+
+<item itemtype="Connector" uid="Connector-166" startpinid="Potentiometer-94-PinM" endpinid="Uno-96-A0" pointList="-348,-248,-540,-248,-540,-304" />
+
+<item itemtype="Connector" uid="Connector-167" startpinid="Resistor-95-rPin" endpinid="BJT-91-base" pointList="-780,-268,-780,-224" />
+
+<item itemtype="Connector" uid="Connector-168" startpinid="Resistor-95-lPin" endpinid="Node-64-0" pointList="-748,-268,-536,-268,-536,-264" />
+
+<item itemtype="Connector" uid="Connector-169" startpinid="Resistor-98-lPin" endpinid="Led-99-lPin" pointList="-736,-292,-796,-292,-796,-320" />
+
+<item itemtype="Connector" uid="Connector-170" startpinid="Resistor-85-rPin" endpinid="Uno-96-2" pointList="-692,-324,-684,-324,-684,-328" />
+
+<item itemtype="Connector" uid="Connector-171" startpinid="AudioOut-90-lPin" endpinid="Uno-96-8" pointList="-580,-428,-580,-272,-684,-272" />
+
+<item itemtype="Connector" uid="Connector-172" startpinid="Uno-96-7" endpinid="Node-80-0" pointList="-684,-288,-684,-288" />
+
+<item itemtype="Connector" uid="Connector-173" startpinid="AudioOut-90-rPin" endpinid="Ground-78-Gnd" pointList="-572,-428,-520,-428,-520,-444" />
+
+<item itemtype="Connector" uid="Connector-174" startpinid="Ground-109-Gnd" endpinid="Potentiometer-88-PinA" pointList="-468,-416,-468,-364,-416,-364" />
+
+<item itemtype="Connector" uid="Connector-175" startpinid="BJT-91-collector" endpinid="Node-77-0" pointList="-804,-208,-804,-192" />
+
+<item itemtype="Connector" uid="Connector-176" startpinid="Node-107-2" endpinid="Node-79-1" pointList="-504,-264,-508,-264" />
+
+<item itemtype="Connector" uid="Connector-177" startpinid="Ground-97-Gnd" endpinid="Potentiometer-76-PinA" pointList="-448,-400,-448,-324,-336,-324" />
+
+<item itemtype="Connector" uid="Connector-178" startpinid="Ground-106-Gnd" endpinid="Potentiometer-94-PinA" pointList="-432,-380,-432,-308,-428,-308,-428,-264,-364,-264" />
+
+<item itemtype="Connector" uid="Connector-179" startpinid="Node-73-2" endpinid="Uno-96-5V0" pointList="-540,-264,-540,-264" />
+
+<item itemtype="Connector" uid="Connector-180" startpinid="Potentiometer-94-PinB" endpinid="Node-75-0" pointList="-332,-264,-516,-264" />
+
+<item itemtype="Connector" uid="Connector-181" startpinid="Node-75-2" endpinid="Node-105-0" pointList="-516,-264,-520,-264" />
+
+<item itemtype="Connector" uid="Connector-182" startpinid="Uno-96-9" endpinid="Servo-101-in2" pointList="-684,-264,-684,-180,-400,-180" />
+
+<item itemtype="Connector" uid="Connector-183" startpinid="Resistor-93-rPin" endpinid="Uno-96-5" pointList="-804,-300,-684,-300,-684,-304" />
+
+<item itemtype="Connector" uid="Connector-184" startpinid="Potentiometer-87-PinB" endpinid="Node-107-0" pointList="-500,-376,-500,-264,-504,-264" />
+
+<item itemtype="Connector" uid="Connector-186" startpinid="Ground-89-Gnd" endpinid="BJT-91-emiter" pointList="-816,-256,-816,-240,-804,-240" />
+
+<item itemtype="Connector" uid="Connector-187" startpinid="Node-71-2" endpinid="Node-73-1" pointList="-752,-104,-540,-104,-540,-264" />
+
+<item itemtype="Connector" uid="Connector-188" startpinid="Led-104-lPin" endpinid="Resistor-93-lPin" pointList="-860,-340,-860,-300,-836,-300" />
+
+<item itemtype="Connector" uid="Connector-189" startpinid="Led-99-rPin" endpinid="Ground-67-Gnd" pointList="-764,-320,-764,-404,-744,-404" />
+
+<item itemtype="Connector" uid="Connector-190" startpinid="Node-82-2" endpinid="Node-73-0" pointList="-528,-264,-540,-264" />
+
+<item itemtype="Connector" uid="Connector-191" startpinid="Resistor-86-lPin" endpinid="Led-74-lPin" pointList="-752,-308,-752,-372,-744,-372" />
+
+<item itemtype="Connector" uid="Connector-193" startpinid="Potentiometer-88-PinB" endpinid="Node-79-0" pointList="-384,-364,-508,-364,-508,-264" />
+
+<item itemtype="Connector" uid="Connector-194" startpinid="Led-104-rPin" endpinid="Ground-83-Gnd" pointList="-828,-340,-828,-380,-804,-380" />
+
+<item itemtype="Connector" uid="Connector-195" startpinid="Resistor-98-rPin" endpinid="Uno-96-6" pointList="-704,-292,-684,-292,-684,-296" />
+
+<item itemtype="Connector" uid="Connector-196" startpinid="Node-80-1" endpinid="Resistor-84-rPin" pointList="-684,-288,-684,-244,-708,-244" />
+
+<item itemtype="Connector" uid="Connector-197" startpinid="Diode-65-rPin" endpinid="Node-71-1" pointList="-752,-132,-752,-104" />
+
+<item itemtype="Connector" uid="Connector-198" startpinid="Node-105-2" endpinid="Node-82-0" pointList="-520,-264,-528,-264" />
+
+<item itemtype="Connector" uid="Connector-199" startpinid="Node-64-2" endpinid="Node-82-1" pointList="-536,-264,-528,-264" />
+
+<item itemtype="Connector" uid="Connector-200" startpinid="Ground-81-Gnd" endpinid="Potentiometer-87-PinA" pointList="-496,-424,-496,-376,-532,-376" />
+
+<item itemtype="Connector" uid="Connector-201" startpinid="Potentiometer-87-PinM" endpinid="Uno-96-A3" pointList="-516,-360,-540,-360,-540,-328" />
+
+<item itemtype="Connector" uid="Connector-202" startpinid="Resistor-85-lPin" endpinid="Led-103-lPin" pointList="-724,-324,-736,-324,-736,-352" />
+
+<item itemtype="Connector" uid="Connector-203" startpinid="Node-79-2" endpinid="Node-75-1" pointList="-508,-264,-516,-264" />
+
+<item itemtype="Connector" uid="Connector-204" startpinid="Potentiometer-76-PinM" endpinid="Uno-96-A1" pointList="-320,-308,-540,-308,-540,-312" />
+
+<item itemtype="Connector" uid="Connector-206" startpinid="Node-110-1" endpinid="Node-111-1" pointList="-676,-344,-684,-344" />
+
+<item itemtype="Connector" uid="Connector-209" startpinid="Node-110-2" endpinid="Node-111-0" pointList="-676,-344,-684,-344" />
+
+<item itemtype="Connector" uid="Connector-210" startpinid="Node-111-2" endpinid="Uno-96-0" pointList="-684,-344,-684,-344" />
+
+<item itemtype="Connector" uid="Connector-218" startpinid="Uno-96-1" endpinid="Mega-30-19" pointList="-684,-336,-620,-336,-620,-408,-232,-408" />
+
+<item itemtype="Connector" uid="Connector-219" startpinid="Mega-30-18" endpinid="Node-110-0" pointList="-232,-400,-344,-400,-344,-344,-676,-344" />
+
+<item itemtype="Connector" uid="Connector-284" startpinid="Resistor-167-lPin" endpinid="Uno-161-6" pointList="428,-600,428,-316,248,-316" />
+
+<item itemtype="Connector" uid="Connector-285" startpinid="Node-177-2" endpinid="Node-176-0" pointList="164,-408,164,-280,216,-280" />
+
+<item itemtype="Connector" uid="Connector-286" startpinid="Node-174-2" endpinid="Node-152-0" pointList="372,-280,392,-280" />
+
+<item itemtype="Connector" uid="Connector-287" startpinid="Resistor-169-rPin" endpinid="Led-159-lPin" pointList="524,-624,524,-532,648,-532" />
+
+<item itemtype="Connector" uid="Connector-288" startpinid="Led-147-rPin" endpinid="Node-158-0" pointList="840,-328,840,-244,476,-244" />
+
+<item itemtype="Connector" uid="Connector-289" startpinid="Resistor-175-lPin" endpinid="Node-173-1" pointList="356,-468,356,-336,372,-336" />
+
+<item itemtype="Connector" uid="Connector-290" startpinid="Node-148-2" endpinid="Node-174-0" pointList="384,-280,372,-280" />
+
+<item itemtype="Connector" uid="Connector-291" startpinid="Node-173-2" endpinid="Uno-161-A2" pointList="372,-336,392,-336,392,-340" />
+
+<item itemtype="Connector" uid="Connector-292" startpinid="Node-157-2" endpinid="Uno-161-GND1" pointList="368,-288,392,-288,392,-292" />
+
+<item itemtype="Connector" uid="Connector-293" startpinid="Led-155-rPin" endpinid="Node-151-0" pointList="748,-484,748,-244,508,-244" />
+
+<item itemtype="Connector" uid="Connector-294" startpinid="Potentiometer-163-PinB" endpinid="Node-156-1" pointList="848,-392,848,-288,376,-288" />
+
+<item itemtype="Connector" uid="Connector-295" startpinid="LDR-164-rPin" endpinid="Node-174-1" pointList="592,-456,592,-280,372,-280" />
+
+<item itemtype="Connector" uid="Connector-296" startpinid="Potentiometer-166-PinM" endpinid="Uno-161-A0" pointList="312,-484,312,-324,392,-324" />
+
+<item itemtype="Connector" uid="Connector-297" startpinid="Resistor-168-rPin" endpinid="Uno-161-3" pointList="192,-336,248,-336,248,-340" />
+
+<item itemtype="Connector" uid="Connector-298" startpinid="Node-146-2" endpinid="Node-170-1" pointList="448,-244,244,-244" />
+
+<item itemtype="Connector" uid="Connector-299" startpinid="Node-150-2" endpinid="DcMotor-149-rPin" pointList="64,-276,64,-540,244,-540,244,-476" />
+
+<item itemtype="Connector" uid="Connector-300" startpinid="DcMotor-149-lPin" endpinid="Node-162-0" pointList="164,-476,164,-416" />
+
+<item itemtype="Connector" uid="Connector-301" startpinid="Resistor-167-rPin" endpinid="Led-155-lPin" pointList="460,-600,712,-600,712,-484,716,-484" />
+
+<item itemtype="Connector" uid="Connector-302" startpinid="Potentiometer-166-PinA" endpinid="Node-148-0" pointList="296,-500,296,-280,384,-280" />
+
+<item itemtype="Connector" uid="Connector-303" startpinid="Resistor-165-rPin" endpinid="Led-147-lPin" pointList="780,-616,780,-328,808,-328" />
+
+<item itemtype="Connector" uid="Connector-304" startpinid="Node-162-2" endpinid="Node-177-0" pointList="164,-416,164,-408" />
+
+<item itemtype="Connector" uid="Connector-305" startpinid="Potentiometer-163-PinM" endpinid="Uno-161-A1" pointList="832,-376,392,-376,392,-332" />
+
+<item itemtype="Connector" uid="Connector-306" startpinid="Node-152-2" endpinid="Uno-161-5V0" pointList="392,-280,392,-284" />
+
+<item itemtype="Connector" uid="Connector-308" startpinid="Led-153-rPin" endpinid="Node-158-1" pointList="872,-476,872,-244,476,-244" />
+
+<item itemtype="Connector" uid="Connector-309" startpinid="Node-170-2" endpinid="Uno-161-GND2" pointList="244,-244,248,-244" />
+
+<item itemtype="Connector" uid="Connector-310" startpinid="LDR-164-lPin" endpinid="Node-173-0" pointList="560,-456,560,-336,372,-336" />
+
+<item itemtype="Connector" uid="Connector-311" startpinid="Resistor-154-lPin" endpinid="Uno-161-8" pointList="116,-572,116,-292,248,-292" />
+
+<item itemtype="Connector" uid="Connector-312" startpinid="Resistor-168-lPin" endpinid="BJT-172-base" pointList="160,-336,40,-336,40,-260" />
+
+<item itemtype="Connector" uid="Connector-313" startpinid="Node-162-1" endpinid="Node-177-1" pointList="164,-416,164,-408" />
+
+<item itemtype="Connector" uid="Connector-314" startpinid="Led-159-rPin" endpinid="Node-151-1" pointList="680,-532,680,-244,508,-244" />
+
+<item itemtype="Connector" uid="Connector-315" startpinid="BJT-172-collector" endpinid="Node-150-0" pointList="64,-276,64,-276" />
+
+<item itemtype="Connector" uid="Connector-318" startpinid="BJT-172-emiter" endpinid="Node-170-0" pointList="64,-244,244,-244" />
+
+<item itemtype="Connector" uid="Connector-319" startpinid="Node-156-2" endpinid="Node-157-0" pointList="376,-288,368,-288" />
+
+<item itemtype="Connector" uid="Connector-320" startpinid="Resistor-154-rPin" endpinid="Led-153-lPin" pointList="148,-572,840,-572,840,-476" />
+
+<item itemtype="Connector" uid="Connector-321" startpinid="Resistor-169-lPin" endpinid="Uno-161-5" pointList="492,-624,492,-324,248,-324" />
+
+<item itemtype="Connector" uid="Connector-322" startpinid="Potentiometer-163-PinA" endpinid="Node-148-1" pointList="816,-392,816,-280,384,-280" />
+
+<item itemtype="Connector" uid="Connector-323" startpinid="Node-151-2" endpinid="Node-146-0" pointList="508,-244,448,-244" />
+
+<item itemtype="Connector" uid="Connector-324" startpinid="Potentiometer-166-PinB" endpinid="Node-156-0" pointList="328,-500,328,-288,376,-288" />
+
+<item itemtype="Connector" uid="Connector-325" startpinid="Diode-160-lPin" endpinid="Node-150-1" pointList="132,-192,132,-276,64,-276" />
+
+<item itemtype="Connector" uid="Connector-326" startpinid="Resistor-165-lPin" endpinid="Uno-161-7" pointList="748,-616,748,-308,248,-308" />
+
+<item itemtype="Connector" uid="Connector-327" startpinid="Diode-160-rPin" endpinid="Node-176-1" pointList="164,-192,216,-192,216,-280" />
+
+<item itemtype="Connector" uid="Connector-328" startpinid="Node-176-2" endpinid="Node-152-1" pointList="216,-280,392,-280" />
+
+<item itemtype="Connector" uid="Connector-329" startpinid="Resistor-175-rPin" endpinid="Node-157-1" pointList="388,-468,388,-288,368,-288" />
+
+<item itemtype="Connector" uid="Connector-330" startpinid="Node-158-2" endpinid="Node-146-1" pointList="476,-244,448,-244" />
+
+<item itemtype="Connector" uid="Connector-331" startpinid="Uno-161-1" endpinid="Mega-30-17" pointList="248,-356,-8,-356,-8,-392,-232,-392" />
+
+<item itemtype="Connector" uid="Connector-332" startpinid="Mega-30-16" endpinid="Uno-161-0" pointList="-232,-384,248,-384,248,-364" />
+
+</circuit>
